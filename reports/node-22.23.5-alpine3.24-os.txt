@@ -1,0 +1,16 @@
+Trivy 0.69.3 image scan, 2026-11-27
+Image: node:22.23.5-alpine3.24 (candidate new base image)
+Command: trivy image --scanners vuln --pkg-types os --severity HIGH,CRITICAL node:22.23.5-alpine3.24
+
+
+Report Summary
+
+┌─────────────────────────────────────────┬────────┬─────────────────┐
+│                 Target                  │  Type  │ Vulnerabilities │
+├─────────────────────────────────────────┼────────┼─────────────────┤
+│ node:22.23.5-alpine3.24 (alpine 3.24.4) │ alpine │        0        │
+└─────────────────────────────────────────┴────────┴─────────────────┘
+Legend:
+- '-': Not scanned
+- '0': Clean (no security findings detected)
+
